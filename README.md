@@ -9,7 +9,7 @@
 
 <br>
 <p align="center"><em>Olá, eu sou <strong>Raissa Barros</strong>! 👩‍💻</em><br>
-Desenvolvedora fullstack em formação, apaixonada por resolver problemas através da programação. Aqui você encontra meus projetos, estudos e evolução diária na área de tecnologia.<br><br>
+Desenvolvedora fullstack em formação e estudante de análise de dados, apaixonada por resolver problemas através da programação. Aqui você encontra meus projetos, estudos e evolução diária na área de tecnologia.<br><br>
 <br>
 
 
